@@ -1,21 +1,33 @@
-class Solution {
+class Solution 
+{
+	
 public:
-    string reverseVowels(string s) {
-        string word = s;
-        int start = 0;
-        int end = s.length() - 1;
-        string vowels = "aeiouAEIOU";
-        while (start < end) {
-            while (start < end && vowels.find(word[start]) == string::npos) {
-                start++;
+    string reverseVowels(string s) 
+    {
+        int i = 0;
+        int j = s.size()-1;
+        
+        while(i<j)
+        {
+            bool flag1 = false, flag2 = false;   
+            if(s[i]=='a' || s[i]=='e' || s[i]=='i' || s[i]=='o' || s[i]=='u' || s[i]=='A' || s[i]=='E' || s[i]=='I' || s[i]=='O' || s[i]=='U')
+            flag1 = true;
+            
+            if(s[j]=='a' || s[j]=='e' || s[j]=='i' || s[j]=='o' || s[j]=='u' || s[j]=='A' || s[j]=='E' || s[j]=='I' || s[j]=='O' || s[j]=='U')
+            flag2 = true;
+            
+            if(flag1 && flag2) 
+            {
+                swap(s[i],s[j]);
+                i++;j--; 
             }
-            while (start < end && vowels.find(word[end]) == string::npos) {
-                end--;
-            }
-            swap(word[start], word[end]);
-            start++;
-            end--;
+            
+            if(!flag1)   
+            i++;
+            if(!flag2)    
+            j--;
         }
-        return word;
-    }
+        
+        return s;
+    } 
 };
