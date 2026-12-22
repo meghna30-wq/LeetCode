@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/meghna30-wq/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/meghna30-wq/LeetCode/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/meghna30-wq/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [1207-unique-number-of-occurrences](https://github.com/meghna30-wq/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/meghna30-wq/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/meghna30-wq/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/meghna30-wq/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/meghna30-wq/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/meghna30-wq/LeetCode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/meghna30-wq/LeetCode/tree/master/0242-valid-anagram) |
+| [1207-unique-number-of-occurrences](https://github.com/meghna30-wq/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/meghna30-wq/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Divide and Conquer
 |  |
