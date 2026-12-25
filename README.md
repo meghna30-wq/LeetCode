@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/meghna30-wq/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/meghna30-wq/LeetCode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/meghna30-wq/LeetCode/tree/master/0204-count-primes) |
+| [0217-contains-duplicate](https://github.com/meghna30-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/meghna30-wq/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1207-unique-number-of-occurrences](https://github.com/meghna30-wq/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/meghna30-wq/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/meghna30-wq/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/meghna30-wq/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/meghna30-wq/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/meghna30-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/meghna30-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/meghna30-wq/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/meghna30-wq/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/meghna30-wq/LeetCode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/meghna30-wq/LeetCode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/meghna30-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/meghna30-wq/LeetCode/tree/master/0242-valid-anagram) |
 | [1207-unique-number-of-occurrences](https://github.com/meghna30-wq/LeetCode/tree/master/1207-unique-number-of-occurrences) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/meghna30-wq/LeetCode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
