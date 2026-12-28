@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/meghna30-wq/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/meghna30-wq/LeetCode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/meghna30-wq/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0036-valid-sudoku](https://github.com/meghna30-wq/LeetCode/tree/master/0036-valid-sudoku) |
 | [0046-permutations](https://github.com/meghna30-wq/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/meghna30-wq/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/meghna30-wq/LeetCode/tree/master/0075-sort-colors) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/meghna30-wq/LeetCode/tree/master/0001-two-sum) |
+| [0036-valid-sudoku](https://github.com/meghna30-wq/LeetCode/tree/master/0036-valid-sudoku) |
 | [0169-majority-element](https://github.com/meghna30-wq/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/meghna30-wq/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/meghna30-wq/LeetCode/tree/master/0242-valid-anagram) |
@@ -224,4 +226,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meghna30-wq/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/meghna30-wq/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+## Matrix
+|  |
+| ------- |
+| [0036-valid-sudoku](https://github.com/meghna30-wq/LeetCode/tree/master/0036-valid-sudoku) |
 <!---LeetCode Topics End-->
