@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/meghna30-wq/LeetCode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/meghna30-wq/LeetCode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/meghna30-wq/LeetCode/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/meghna30-wq/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/meghna30-wq/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meghna30-wq/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/meghna30-wq/LeetCode/tree/master/0136-single-number) |
@@ -238,10 +239,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/meghna30-wq/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/meghna30-wq/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/meghna30-wq/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Matrix
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/meghna30-wq/LeetCode/tree/master/0036-valid-sudoku) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/meghna30-wq/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/meghna30-wq/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
